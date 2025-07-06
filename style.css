@@ -77,10 +77,39 @@ h1 {
     opacity: 0.9;
 }
 
-.categories {
+.categories, .content-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    grid-column: 1 / -1; /* Span full width */
+}
+
+.page-title {
+    font-size: 2rem;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.back-button {
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.back-button:hover {
+    background: rgba(255,255,255,0.3);
 }
 
 .category-card {
@@ -109,9 +138,66 @@ h1 {
     opacity: 0.8;
 }
 
+.game-card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.game-card .game-title {
+    font-size: 1.3rem;
+    color: #ffd700;
+}
+
+.game-card .game-description {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    flex-grow: 1;
+}
+
+.game-card .game-meta {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.game-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.tag {
+    background: rgba(0,0,0,0.2);
+    color: #f0f0f0;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+}
+
+.difficulty {
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.difficulty-Easy { background: #28a745; color: white; }
+.difficulty-Medium { background: #ffc107; color: #333; }
+.difficulty-Hard { background: #dc3545; color: white; }
+
 .loading {
     text-align: center;
     padding: 40px;
     font-size: 1.2rem;
+    grid-column: 1 / -1;
 }
-
