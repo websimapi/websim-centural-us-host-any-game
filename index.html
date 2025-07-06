@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centural.us - Host ANY Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .search-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        
+        .search-box {
+            width: 100%;
+            max-width: 600px;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 50px;
+            outline: none;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #ffd700;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .category-card {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+        
+        .category-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #ffd700;
+        }
+        
+        .category-count {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CENTURAL.US</h1>
+            <p class="subtitle">Host and Play ANY Game - The Ultimate Gaming Platform</p>
+        </header>
+        
+        <div class="search-container">
+            <input type="text" class="search-box" placeholder="Search from thousands of games..." id="gameSearch">
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="totalGames">0</div>
+                <div class="stat-label">Total Games</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="totalCategories">0</div>
+                <div class="stat-label">Categories</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="totalPlatforms">0</div>
+                <div class="stat-label">Platforms</div>
+            </div>
+        </div>
+        
+        <div class="categories" id="categoriesContainer">
+            <div class="loading">Loading game database...</div>
+        </div>
+    </div>
+
+    <script>
+        let gamesData = {};
+        
+        async function loadGamesData() {
+            try {
+                const response = await fetch('./games-database.json');
+                gamesData = await response.json();
+                displayStats();
+                displayCategories();
+            } catch (error) {
+                console.error('Error loading games data:', error);
+                document.getElementById('categoriesContainer').innerHTML = '<div class="loading">Error loading games database.</div>';
+            }
+        }
+        
+        function displayStats() {
+            let totalGames = 0;
+            let totalCategories = Object.keys(gamesData).length;
+            let platformsSet = new Set();
+            
+            Object.values(gamesData).forEach(category => {
+                totalGames += category.games.length;
+                category.games.forEach(game => {
+                    if (game.platforms) {
+                        game.platforms.forEach(platform => platformsSet.add(platform));
+                    }
+                });
+            });
+            
+            document.getElementById('totalGames').textContent = totalGames.toLocaleString();
+            document.getElementById('totalCategories').textContent = totalCategories;
+            document.getElementById('totalPlatforms').textContent = platformsSet.size;
+        }
+        
+        function displayCategories() {
+            const container = document.getElementById('categoriesContainer');
+            container.innerHTML = '';
+            
+            Object.entries(gamesData).forEach(([categoryKey, category]) => {
+                const card = document.createElement('div');
+                card.className = 'category-card';
+                card.innerHTML = `
+                    <div class="category-title">${category.name}</div>
+                    <div class="category-count">${category.games.length} games</div>
+                `;
+                card.addEventListener('click', () => {
+                    alert(`${category.name} category selected! Games: ${category.games.map(g => g.name).slice(0, 10).join(', ')}${category.games.length > 10 ? '...' : ''}`);
+                });
+                container.appendChild(card);
+            });
+        }
+        
+        // Search functionality
+        document.getElementById('gameSearch').addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            if (searchTerm.length < 2) {
+                displayCategories();
+                return;
+            }
+            
+            const filteredGames = [];
+            Object.values(gamesData).forEach(category => {
+                category.games.forEach(game => {
+                    if (game.name.toLowerCase().includes(searchTerm) || 
+                        game.description.toLowerCase().includes(searchTerm)) {
+                        filteredGames.push({...game, category: category.name});
+                    }
+                });
+            });
+            
+            displaySearchResults(filteredGames);
+        });
+        
+        function displaySearchResults(games) {
+            const container = document.getElementById('categoriesContainer');
+            container.innerHTML = '';
+            
+            if (games.length === 0) {
+                container.innerHTML = '<div class="loading">No games found matching your search.</div>';
+                return;
+            }
+            
+            games.slice(0, 20).forEach(game => {
+                const card = document.createElement('div');
+                card.className = 'category-card';
+                card.innerHTML = `
+                    <div class="category-title">${game.name}</div>
+                    <div class="category-count">${game.category} • ${game.min_players}-${game.max_players} players</div>
+                `;
+                container.appendChild(card);
+            });
+        }
+        
+        // Load data on page load
+        loadGamesData();
+    </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
