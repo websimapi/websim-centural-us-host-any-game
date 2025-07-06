@@ -1,0 +1,126 @@
+{
+  "name": "Word Games",
+  "description": "Games focused on vocabulary and language skills",
+  "games": [
+    {
+      "name": "Boggle",
+      "description": "Word finding in letter grid",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word Finding",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Hangman",
+      "description": "Word guessing game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word Guessing",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Word Association",
+      "description": "Connected word game",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Association",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Rhyme Time",
+      "description": "Rhyming word game",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Rhyming",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Anagrams",
+      "description": "Letter rearrangement game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word Puzzle",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Word Ladder",
+      "description": "Word transformation game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word Puzzle",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Ghost",
+      "description": "Word spelling avoidance game",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word Spelling",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Alphabet Game",
+      "description": "Sequential letter word game",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Alphabet",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Story Building",
+      "description": "Collaborative storytelling game",
+      "min_players": 3,
+      "max_players": 12,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Storytelling",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Password",
+      "description": "Word clue giving game",
+      "min_players": 4,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word Clues",
+      "difficulty": "Medium"
+    }
+  ]
+}

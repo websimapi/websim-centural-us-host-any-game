@@ -1,0 +1,126 @@
+{
+  "name": "Trivia Games",
+  "description": "Knowledge-based question and answer games",
+  "games": [
+    {
+      "name": "Trivial Pursuit",
+      "description": "General knowledge board game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Knowledge",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Jeopardy",
+      "description": "Answer-in-question format game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Knowledge",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Quiz Bowl",
+      "description": "Academic competition format",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Academic",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Family Feud",
+      "description": "Survey-based guessing game",
+      "min_players": 4,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Survey",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Who Wants to Be a Millionaire",
+      "description": "Multiple choice trivia game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Knowledge",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Are You Smarter Than a 5th Grader",
+      "description": "Elementary knowledge game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Elementary",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "description": "Word puzzle game show",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word Puzzle",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Name That Tune",
+      "description": "Music identification game",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Music",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Geography Quiz",
+      "description": "Location-based trivia",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Geography",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Movie Trivia",
+      "description": "Film knowledge game",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Entertainment",
+      "difficulty": "Medium"
+    }
+  ]
+}

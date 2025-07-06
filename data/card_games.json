@@ -1,0 +1,126 @@
+{
+  "name": "Card Games",
+  "description": "Games played with standard or custom card decks",
+  "games": [
+    {
+      "name": "Poker",
+      "description": "Betting game with card hands",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Gambling",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Blackjack",
+      "description": "Card game against the dealer",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Gambling",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Uno",
+      "description": "Matching card game with special cards",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Family",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Go Fish",
+      "description": "Matching game for families",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Family",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Bridge",
+      "description": "Trick-taking partnership game",
+      "min_players": 4,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Trick-taking",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Spades",
+      "description": "Partnership trick-taking game",
+      "min_players": 4,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Trick-taking",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Hearts",
+      "description": "Trick-avoidance card game",
+      "min_players": 4,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Trick-taking",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Rummy",
+      "description": "Matching card game with melds",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Matching",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Crazy Eights",
+      "description": "Shedding-type card game",
+      "min_players": 2,
+      "max_players": 7,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Shedding",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "War",
+      "description": "Simple comparing card game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Comparing",
+      "difficulty": "Easy"
+    }
+  ]
+}

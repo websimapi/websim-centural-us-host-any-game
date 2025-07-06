@@ -1,0 +1,116 @@
+{
+  "name": "Sports",
+  "description": "Physical competitive activities and games",
+  "games": [
+    {
+      "name": "Basketball",
+      "description": "Team sport with hoops and ball",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Team Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Football",
+      "description": "Team sport with goals and ball",
+      "min_players": 2,
+      "max_players": 22,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Team Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Tennis",
+      "description": "Racket sport with net",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Racket Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Volleyball",
+      "description": "Team sport with net and ball",
+      "min_players": 2,
+      "max_players": 12,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Team Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Badminton",
+      "description": "Racket sport with shuttlecock",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Racket Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Table Tennis",
+      "description": "Indoor racket sport",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Racket Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Pool/Billiards",
+      "description": "Cue sport with balls and table",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Cue Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Darts",
+      "description": "Throwing game with dartboard",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Throwing",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Bowling",
+      "description": "Rolling game with pins",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Bowling",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Horseshoes",
+      "description": "Throwing game with horseshoes",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Throwing",
+      "difficulty": "Easy"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Racing Games",
+  "description": "Competitive speed and racing games",
+  "games": [
+    {
+      "name": "Mario Kart",
+      "description": "Arcade kart racing game",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Console"
+      ],
+      "genre": "Arcade Racing",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Gran Turismo",
+      "description": "Realistic racing simulation",
+      "min_players": 2,
+      "max_players": 16,
+      "platforms": [
+        "Console"
+      ],
+      "genre": "Simulation Racing",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Forza Horizon",
+      "description": "Open world racing game",
+      "min_players": 2,
+      "max_players": 12,
+      "platforms": [
+        "Console",
+        "PC"
+      ],
+      "genre": "Open World Racing",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "F1 Series",
+      "description": "Formula 1 racing simulation",
+      "min_players": 2,
+      "max_players": 22,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Formula Racing",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Need for Speed",
+      "description": "Street racing game series",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Street Racing",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Dirt Rally",
+      "description": "Off-road rally racing",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Rally Racing",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "TrackMania",
+      "description": "Arcade racing with stunts",
+      "min_players": 2,
+      "max_players": 100,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Stunt Racing",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Burnout",
+      "description": "High-speed arcade racing",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Arcade Racing",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Wreckfest",
+      "description": "Demolition derby racing",
+      "min_players": 2,
+      "max_players": 24,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Demolition Racing",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Slot Car Racing",
+      "description": "Physical model car racing",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical"
+      ],
+      "genre": "Model Racing",
+      "difficulty": "Easy"
+    }
+  ]
+}

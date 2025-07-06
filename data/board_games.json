@@ -1,0 +1,126 @@
+{
+  "name": "Board Games",
+  "description": "Traditional tabletop games played with boards, pieces, and cards",
+  "games": [
+    {
+      "name": "Monopoly",
+      "description": "Property trading board game",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Strategy",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Scrabble",
+      "description": "Word formation game using letter tiles",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Risk",
+      "description": "Strategic conquest board game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Strategy",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Settlers of Catan",
+      "description": "Resource management and trading game",
+      "min_players": 3,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Strategy",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Chess",
+      "description": "Classic strategy game with pieces",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Strategy",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Checkers",
+      "description": "Strategy game with jumping pieces",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Strategy",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Backgammon",
+      "description": "Race game with dice and strategy",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Strategy",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Clue",
+      "description": "Mystery deduction board game",
+      "min_players": 3,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Deduction",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Ticket to Ride",
+      "description": "Railway-themed strategy game",
+      "min_players": 2,
+      "max_players": 5,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Strategy",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Pandemic",
+      "description": "Cooperative disease-fighting game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Cooperative",
+      "difficulty": "Medium"
+    }
+  ]
+}

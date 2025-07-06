@@ -1,0 +1,126 @@
+{
+  "name": "Puzzle Games",
+  "description": "Games focused on problem-solving and logic",
+  "games": [
+    {
+      "name": "Sudoku",
+      "description": "Number placement puzzle",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Logic",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Crossword",
+      "description": "Word puzzle with clues",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Jigsaw Puzzle",
+      "description": "Picture assembly puzzle",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Assembly",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Word Search",
+      "description": "Letter grid word finding",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Rubik's Cube",
+      "description": "3D combination puzzle",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Combination",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Tangram",
+      "description": "Shape dissection puzzle",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Shape",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Escape Room",
+      "description": "Team puzzle solving adventure",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Adventure",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Riddles",
+      "description": "Logic and wordplay puzzles",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Logic",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Brain Teasers",
+      "description": "Mental challenge puzzles",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Logic",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Pattern Recognition",
+      "description": "Visual pattern matching",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Pattern",
+      "difficulty": "Medium"
+    }
+  ]
+}

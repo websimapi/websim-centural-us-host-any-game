@@ -1,0 +1,126 @@
+{
+  "name": "Role Playing Games",
+  "description": "Games where players assume character roles",
+  "games": [
+    {
+      "name": "Dungeons & Dragons",
+      "description": "Fantasy tabletop RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Fantasy RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Pathfinder",
+      "description": "Fantasy adventure RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Fantasy RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Call of Cthulhu",
+      "description": "Horror investigation RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Horror RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Shadowrun",
+      "description": "Cyberpunk fantasy RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Cyberpunk RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Vampire: The Masquerade",
+      "description": "Modern gothic RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Gothic RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Star Wars RPG",
+      "description": "Science fiction RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Sci-Fi RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Warhammer 40K RPG",
+      "description": "Dark future RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Grimdark RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "GURPS",
+      "description": "Generic universal RPG system",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Universal RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Cyberpunk 2020",
+      "description": "Dystopian future RPG",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Cyberpunk RPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Fiasco",
+      "description": "Collaborative storytelling RPG",
+      "min_players": 3,
+      "max_players": 5,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Narrative RPG",
+      "difficulty": "Medium"
+    }
+  ]
+}

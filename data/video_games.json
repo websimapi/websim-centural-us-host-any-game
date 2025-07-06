@@ -1,0 +1,182 @@
+{
+  "name": "Video Games",
+  "description": "Digital games played on computers, consoles, and mobile devices",
+  "games": [
+    {
+      "name": "Among Us",
+      "description": "Social deduction game in space setting",
+      "min_players": 4,
+      "max_players": 15,
+      "platforms": [
+        "PC",
+        "Mobile",
+        "Console"
+      ],
+      "genre": "Social Deduction",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Minecraft",
+      "description": "Sandbox building and survival game",
+      "min_players": 2,
+      "max_players": 100,
+      "platforms": [
+        "PC",
+        "Mobile",
+        "Console"
+      ],
+      "genre": "Sandbox",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Counter-Strike 2",
+      "description": "Tactical first-person shooter",
+      "min_players": 2,
+      "max_players": 32,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "FPS",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Fortnite",
+      "description": "Battle royale with building mechanics",
+      "min_players": 2,
+      "max_players": 100,
+      "platforms": [
+        "PC",
+        "Mobile",
+        "Console"
+      ],
+      "genre": "Battle Royale",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "League of Legends",
+      "description": "Multiplayer online battle arena",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "MOBA",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Rocket League",
+      "description": "Soccer with rocket-powered cars",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Sports",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Valorant",
+      "description": "Tactical shooter with abilities",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "FPS",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Fall Guys",
+      "description": "Battle royale party game",
+      "min_players": 2,
+      "max_players": 60,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Party",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Overwatch 2",
+      "description": "Team-based first-person shooter",
+      "min_players": 2,
+      "max_players": 12,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "FPS",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "World of Warcraft",
+      "description": "Massively multiplayer online role-playing game",
+      "min_players": 2,
+      "max_players": 40,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "MMORPG",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Apex Legends",
+      "description": "Battle royale with unique legends",
+      "min_players": 2,
+      "max_players": 60,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Battle Royale",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Garry's Mod",
+      "description": "Physics sandbox game",
+      "min_players": 2,
+      "max_players": 128,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Sandbox",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Call of Duty: Warzone",
+      "description": "Battle royale first-person shooter",
+      "min_players": 2,
+      "max_players": 150,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Battle Royale",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Dota 2",
+      "description": "Multiplayer online battle arena",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "MOBA",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Team Fortress 2",
+      "description": "Class-based multiplayer shooter",
+      "min_players": 2,
+      "max_players": 32,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "FPS",
+      "difficulty": "Medium"
+    }
+  ]
+}

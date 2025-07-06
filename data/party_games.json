@@ -1,0 +1,126 @@
+{
+  "name": "Party Games",
+  "description": "Social games designed for groups and entertainment",
+  "games": [
+    {
+      "name": "Charades",
+      "description": "Acting and guessing game",
+      "min_players": 4,
+      "max_players": 20,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Acting",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Pictionary",
+      "description": "Drawing and guessing game",
+      "min_players": 4,
+      "max_players": 16,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Drawing",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "20 Questions",
+      "description": "Deductive questioning game",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Deduction",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Mafia",
+      "description": "Social deduction role-playing game",
+      "min_players": 5,
+      "max_players": 20,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Social Deduction",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Werewolf",
+      "description": "Social deduction game with roles",
+      "min_players": 5,
+      "max_players": 20,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Social Deduction",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Taboo",
+      "description": "Word guessing game with forbidden words",
+      "min_players": 4,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Truth or Dare",
+      "description": "Question and challenge party game",
+      "min_players": 3,
+      "max_players": 12,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Social",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Never Have I Ever",
+      "description": "Confession-style party game",
+      "min_players": 3,
+      "max_players": 15,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Social",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Categories",
+      "description": "Word association game",
+      "min_players": 3,
+      "max_players": 12,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Word",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Two Truths and a Lie",
+      "description": "Deception and guessing game",
+      "min_players": 3,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Deduction",
+      "difficulty": "Easy"
+    }
+  ]
+}

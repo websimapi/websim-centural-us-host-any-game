@@ -1,0 +1,126 @@
+{
+  "name": "Strategy Games",
+  "description": "Games requiring tactical thinking and planning",
+  "games": [
+    {
+      "name": "Go",
+      "description": "Ancient territory control game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Abstract Strategy",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Othello/Reversi",
+      "description": "Disc flipping strategy game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Abstract Strategy",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Connect Four",
+      "description": "Vertical alignment game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Connection",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Tic-Tac-Toe",
+      "description": "Simple alignment game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Connection",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Battleship",
+      "description": "Naval combat guessing game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Deduction",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Mancala",
+      "description": "Ancient seed sowing game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Count and Capture",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Nine Men's Morris",
+      "description": "Ancient alignment strategy game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Abstract Strategy",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Stratego",
+      "description": "Military strategy board game",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "War Game",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Axis & Allies",
+      "description": "World War II strategy game",
+      "min_players": 2,
+      "max_players": 5,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "War Game",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Diplomacy",
+      "description": "Negotiation and strategy game",
+      "min_players": 2,
+      "max_players": 7,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Negotiation",
+      "difficulty": "Hard"
+    }
+  ]
+}
