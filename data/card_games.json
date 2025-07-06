@@ -121,6 +121,78 @@
       ],
       "genre": "Comparing",
       "difficulty": "Easy"
+    },
+    {
+      "name": "Exploding Kittens",
+      "description": "Strategic card game with humor",
+      "min_players": 2,
+      "max_players": 5,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Party",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Cards Against Humanity",
+      "description": "Adult party game with inappropriate humor",
+      "min_players": 4,
+      "max_players": 20,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Party",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Sushi Go!",
+      "description": "Card drafting game with cute sushi theme",
+      "min_players": 2,
+      "max_players": 5,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Drafting",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Love Letter",
+      "description": "Deduction game with minimal cards",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Deduction",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "The Resistance: Avalon",
+      "description": "Social deduction game with Arthurian theme",
+      "min_players": 5,
+      "max_players": 10,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Social Deduction",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Dominion",
+      "description": "Deck-building card game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Deck Building",
+      "difficulty": "Medium"
     }
   ]
 }

@@ -121,6 +121,64 @@
       ],
       "genre": "Deduction",
       "difficulty": "Easy"
+    },
+    {
+      "name": "Jackbox Games",
+      "description": "Collection of party games played with phones",
+      "min_players": 3,
+      "max_players": 10,
+      "platforms": [
+        "Digital"
+      ],
+      "genre": "Trivia",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Heads Up!",
+      "description": "Guessing game using mobile app",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "Digital"
+      ],
+      "genre": "Guessing",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Telestrations",
+      "description": "Drawing and guessing telephone game",
+      "min_players": 4,
+      "max_players": 12,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Drawing",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Wavelength",
+      "description": "Team communication game with concepts",
+      "min_players": 2,
+      "max_players": 12,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Communication",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Spaceteam",
+      "description": "Cooperative real-time card game",
+      "min_players": 3,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Cooperative",
+      "difficulty": "Medium"
     }
   ]
 }

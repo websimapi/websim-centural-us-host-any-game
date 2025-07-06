@@ -121,6 +121,102 @@
       ],
       "genre": "Cooperative",
       "difficulty": "Medium"
+    },
+    {
+      "name": "Wingspan",
+      "description": "Bird-themed engine building game",
+      "min_players": 2,
+      "max_players": 5,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Engine Building",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Azul",
+      "description": "Tile-laying puzzle game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Tile Placement",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Splendor",
+      "description": "Gem trading and collection game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Engine Building",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "7 Wonders",
+      "description": "Civilization building card drafting game",
+      "min_players": 2,
+      "max_players": 7,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Drafting",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Codenames",
+      "description": "Word-based team deduction game",
+      "min_players": 4,
+      "max_players": 8,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Deduction",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "King of Tokyo",
+      "description": "Dice-rolling monster battle game",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Dice Rolling",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Machi Koro",
+      "description": "City building dice game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "City Building",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Betrayal at House on the Hill",
+      "description": "Horror exploration game with traitor mechanic",
+      "min_players": 3,
+      "max_players": 6,
+      "platforms": [
+        "Physical",
+        "Digital"
+      ],
+      "genre": "Horror",
+      "difficulty": "Medium"
     }
   ]
 }

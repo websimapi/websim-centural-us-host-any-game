@@ -177,6 +177,182 @@
       ],
       "genre": "FPS",
       "difficulty": "Medium"
+    },
+    {
+      "name": "Don't Starve Together",
+      "description": "Cooperative survival game with crafting and exploration",
+      "min_players": 2,
+      "max_players": 6,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Survival",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Grand Theft Auto V",
+      "description": "Open world action-adventure with online multiplayer",
+      "min_players": 2,
+      "max_players": 30,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Action Adventure",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "RuneScape",
+      "description": "Fantasy MMORPG with questing and PvP",
+      "min_players": 2,
+      "max_players": 2000,
+      "platforms": [
+        "PC",
+        "Mobile"
+      ],
+      "genre": "MMORPG",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "OpenRCT2",
+      "description": "Open source roller coaster tycoon with multiplayer",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Simulation",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "FreeSO",
+      "description": "Open source recreation of The Sims Online",
+      "min_players": 2,
+      "max_players": 100,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Social Simulation",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Rust",
+      "description": "Multiplayer survival game with base building",
+      "min_players": 2,
+      "max_players": 300,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Survival",
+      "difficulty": "Hard"
+    },
+    {
+      "name": "Terraria",
+      "description": "2D sandbox adventure with crafting and exploration",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "PC",
+        "Console",
+        "Mobile"
+      ],
+      "genre": "Sandbox",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Stardew Valley",
+      "description": "Cooperative farming and life simulation",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "PC",
+        "Console",
+        "Mobile"
+      ],
+      "genre": "Simulation",
+      "difficulty": "Easy"
+    },
+    {
+      "name": "Sea of Thieves",
+      "description": "Pirate adventure with cooperative gameplay",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Adventure",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Phasmophobia",
+      "description": "Cooperative ghost hunting horror game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Horror",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Deep Rock Galactic",
+      "description": "Cooperative mining shooter with dwarves",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "FPS",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Satisfactory",
+      "description": "Factory building and automation game",
+      "min_players": 2,
+      "max_players": 4,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Simulation",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Raft",
+      "description": "Ocean survival game with cooperative building",
+      "min_players": 2,
+      "max_players": 8,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Survival",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "Valheim",
+      "description": "Viking survival and exploration game",
+      "min_players": 2,
+      "max_players": 10,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Survival",
+      "difficulty": "Medium"
+    },
+    {
+      "name": "It Takes Two",
+      "description": "Cooperative adventure platformer",
+      "min_players": 2,
+      "max_players": 2,
+      "platforms": [
+        "PC",
+        "Console"
+      ],
+      "genre": "Adventure",
+      "difficulty": "Easy"
     }
   ]
 }
